@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 .box{
-    background-color:  white;
+    background-color:  rgb(232, 230, 230);
     width:27vw;
     height:53vh;
     box-shadow: 2px 5px 10px rgba(0,0,0,0.5);
@@ -14,6 +14,7 @@
 }
 #answer{
     background-color: white;
+    font-size: 20px;
     width:25vw;
     height:50px;
     margin-left:8px;
@@ -33,7 +34,6 @@
     width: 50px;
     height: 30px;
     background-color: white;
-    text-align: center;
     border: 2px solid white;
     border-radius: 2px;
     margin-bottom: 5px;
@@ -60,41 +60,43 @@
     background-color: blue;
     border: 2px solid blue;
 }
-@media screen and (min-width:1200px){
+@media screen and (min-width:1400px){
     .box{
-        width:29vw;
-        height:67vh;
-        margin-left: 500px;
+        width:20vw;
+        height:45vh;
+        margin-left: 400px;
+        /* background-color: red; */
     }
     .btn{
-        width: 27vw;
-        height:280px;
+        width: 18vw;
+        height:180px;
         position: relative;
     }
     .btn button{
-        width: 50px;
-        height: 50px;
-        margin-left:25px;
+        width: 40px;
+        height: 30px;
+        margin-left:15px;
     }
     #answer{
-        width:27vw;
-        font-size: 30px;
+        width:18vw;
+        font-size: 25px;
     }
     #green{
-    height: 150px;
+    height: 95px;
     position: absolute;
-    top:120px;
-    right: 30px;
+    top:75px;
+    right:34px;
     }
-}
-@media screen and (max-width:1200px){
+} 
+@media screen and (max-width:1400px){
     .box{
-        width:25vw;
-        height:53vh;
+        width:20vw;
+        height:45vh;
         margin-left: 400px;
+        /* background-color: red; */
     }
     .btn{
-        width: 23vw;
+        width: 18vw;
         height:180px;
         position: relative;
     }
@@ -104,90 +106,124 @@
         margin-left:10px;
     }
     #answer{
-        width:23vw;
+        width:18vw;
         font-size: 20px;
     }
     #green{
+    height: 95px;
     position: absolute;
-    top:70px;
-    right: 20px;
+    top:75px;
+    right:34px;
     }
-}
-@media screen and (max-width:1000px){
+} 
+@media screen and (max-width:1200px){
     .box{
-        width:23vw;
-        height:50vh;
+        width:18vw;
+        height:45vh;
     }
     .btn{
-        width: 21vw;
+        width: 16vw;
         height:180px;
         position: relative;
     }
     .btn button{
         width: 30px;
         height: 30px;
-        margin-left:15px;
+        margin-left:10px;
     }
     #answer{
-        width:21vw;
+        width:16vw;
         font-size: 20px;
     }
     #green{
     position: absolute;
     top:70px;
+    right: 18px;
     }
 }
-@media screen and (max-width:770px){
+
+@media screen and (max-width:1000px){
     .box{
-        width:24vw;
-        height:20vh;
+        width:23vw;
+        height:40vh;
         margin-left: 250px;
     }
     .btn{
-        width: 19vw;
-        height:180px;
+        width: 20vw;
+        height:150px;
         position: relative;
+        /* background-color: rgb(227, 19, 19); */
+        margin-top: 20px;
     }
     .btn button{
         width: 25px;
         height: 20px;
-        margin-left:8px;
+        margin-left:18px;
     }
     #answer{
-        width:22vw;
+        width:20vw;
         font-size: 20px;
     }
     #green{
     position: absolute;
     top:50px;
-    right: 0px;
+    right: 15px;
     height: 70px;
     }
 }
-@media screen and (max-width:420px){
+
+@media screen and (max-width:800px){
     .box{
-        width:30vw;
-        height:23vh;
+        width:26vw;
+        height:45vh;
+        margin-left: 250px;
+    }
+    .btn{
+        width: 23vw;
+        height:180px;
+        position: relative;
+    }
+    .btn button{
+        width: 25px;
+        height: 25px;
+        margin-left:13px;
+    }
+    #answer{
+        width:23vw;
+        font-size: 20px;
+    }
+    #green{
+    position: absolute;
+    top:60px;
+    right: 15px;
+    height: 85px;
+    }
+}
+@media screen and (max-width:450px){
+    .box{
+        width:35vw;
+        height:30vh;
         margin-left: 150px;
     }
     .btn{
-        width: 25vw;
+        width: 31vw;
         height:180px;
         position: relative;
     }
     .btn button{
         width: 20px;
         height: 20px;
-        margin-left:2px;
+        margin-left:8px;
     }
     #answer{
-        width:25vw;
+        width:31vw;
+        height: 30px;
         font-size: 20px;
     }
     #green{
     height: 70px;
     position: absolute;
     top:50px;
-    right: 2px;
+    right: 15px;
     }
-}
+} 
