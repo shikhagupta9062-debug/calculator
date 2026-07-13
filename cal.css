@@ -1,0 +1,193 @@
+*{
+    padding: opx;
+    margin:0px;
+    box-sizing: border-box;
+}
+.box{
+    background-color:  white;
+    width:27vw;
+    height:53vh;
+    box-shadow: 2px 5px 10px rgba(0,0,0,0.5);
+    border-radius: 5px;
+    margin-top: 100px;
+    margin-left: 300px;
+}
+#answer{
+    background-color: white;
+    width:25vw;
+    height:50px;
+    margin-left:8px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border: 2px solid rgba(0, 0, 0,0.1);
+    border-radius: 5px;
+}
+.btn{
+    position: relative;
+    width:25vw;
+    height:170px;
+    margin-left: 15px;
+    margin-top: 10px;
+}
+.btn button{
+    width: 50px;
+    height: 30px;
+    background-color: white;
+    text-align: center;
+    border: 2px solid white;
+    border-radius: 2px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+    box-shadow: 2px 5px 10px rgba(0,0,0,0.5);
+}
+#blue{
+    background-color: blue;
+    border: 2px solid blue;
+}
+#red{
+    background-color: red;
+    border: 2px solid red;
+}
+#green{
+    background-color: green;
+    border: 2px solid green;
+    height:100px;
+    position: absolute;
+    top:70px;
+    right:20px;
+}
+#clear{
+    background-color: blue;
+    border: 2px solid blue;
+}
+@media screen and (min-width:1200px){
+    .box{
+        width:29vw;
+        height:67vh;
+        margin-left: 500px;
+    }
+    .btn{
+        width: 27vw;
+        height:280px;
+        position: relative;
+    }
+    .btn button{
+        width: 50px;
+        height: 50px;
+        margin-left:25px;
+    }
+    #answer{
+        width:27vw;
+        font-size: 30px;
+    }
+    #green{
+    height: 150px;
+    position: absolute;
+    top:120px;
+    right: 30px;
+    }
+}
+@media screen and (max-width:1200px){
+    .box{
+        width:25vw;
+        height:53vh;
+        margin-left: 400px;
+    }
+    .btn{
+        width: 23vw;
+        height:180px;
+        position: relative;
+    }
+    .btn button{
+        width: 40px;
+        height: 30px;
+        margin-left:10px;
+    }
+    #answer{
+        width:23vw;
+        font-size: 20px;
+    }
+    #green{
+    position: absolute;
+    top:70px;
+    right: 20px;
+    }
+}
+@media screen and (max-width:1000px){
+    .box{
+        width:23vw;
+        height:50vh;
+    }
+    .btn{
+        width: 21vw;
+        height:180px;
+        position: relative;
+    }
+    .btn button{
+        width: 30px;
+        height: 30px;
+        margin-left:15px;
+    }
+    #answer{
+        width:21vw;
+        font-size: 20px;
+    }
+    #green{
+    position: absolute;
+    top:70px;
+    }
+}
+@media screen and (max-width:770px){
+    .box{
+        width:24vw;
+        height:20vh;
+        margin-left: 250px;
+    }
+    .btn{
+        width: 19vw;
+        height:180px;
+        position: relative;
+    }
+    .btn button{
+        width: 25px;
+        height: 20px;
+        margin-left:8px;
+    }
+    #answer{
+        width:22vw;
+        font-size: 20px;
+    }
+    #green{
+    position: absolute;
+    top:50px;
+    right: 0px;
+    height: 70px;
+    }
+}
+@media screen and (max-width:420px){
+    .box{
+        width:30vw;
+        height:23vh;
+        margin-left: 150px;
+    }
+    .btn{
+        width: 25vw;
+        height:180px;
+        position: relative;
+    }
+    .btn button{
+        width: 20px;
+        height: 20px;
+        margin-left:2px;
+    }
+    #answer{
+        width:25vw;
+        font-size: 20px;
+    }
+    #green{
+    height: 70px;
+    position: absolute;
+    top:50px;
+    right: 2px;
+    }
+}
